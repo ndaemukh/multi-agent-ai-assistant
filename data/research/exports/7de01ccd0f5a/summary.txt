@@ -1,0 +1,3 @@
+Project kickoff mode turns the task into a decision-support execution brief with 9 reusable sections, keeps the default path local-first, and makes the next implementation slice easier to validate.
+
+Next action: Implement the smallest exported artifact first, then widen scope only after the smoke path is stable.

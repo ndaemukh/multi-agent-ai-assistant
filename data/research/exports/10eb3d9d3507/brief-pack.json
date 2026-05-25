@@ -1,0 +1,308 @@
+{
+  "run_id": "10eb3d9d3507",
+  "created_at": "2026-05-24T23:33:50.133456",
+  "workspace_type": "Model audit",
+  "summary": "Model audit mode turns the task into a decision-support execution brief with 10 reusable sections, keeps the default path local-first, and makes the next implementation slice easier to validate.",
+  "next_action": "Implement the smallest exported artifact first, then widen scope only after the smoke path is stable.",
+  "steps": [
+    {
+      "name": "Research agent",
+      "focus": "Clarify outcome, stakeholders, constraints, and information gaps.",
+      "output": "Clarify outcome, stakeholders, constraints, and information gaps. for this run should center on audit, whether, forecasting, project, ready, present. Use the workspace evidence to keep the brief local-first, measurable, and easy to validate. Prior context: - Validation checklist: List the exact smoke tests and artifact checks before declaring\nthe work done. Notes: Need a publishable recommendation, not only raw metrics. CSV\nadapter found 3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First\nrow: symbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.",
+      "checklist": [
+        "Define the user and delivery artifact.",
+        "List the external inputs or datasets needed.",
+        "Name the main risks before implementation."
+      ],
+      "next_handoff": "Provide a scoped brief and constraints to the data analyst."
+    },
+    {
+      "name": "Data analyst",
+      "focus": "Translate the task into measurable success criteria and evaluation signals.",
+      "output": "Translate the task into measurable success criteria and evaluation signals. for this run should center on audit, whether, forecasting, project, ready, present. Use the workspace evidence to keep the brief local-first, measurable, and easy to validate. Prior context: - Validation checklist: List the exact smoke tests and artifact checks before declaring\nthe work done. Notes: Need a publishable recommendation, not only raw metrics. CSV\nadapter found 3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First\nrow: symbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.  Clarify\noutcome, stakeholders, constraints, and information gaps. for this run should center on\naudit, whether, forecasting, project, ready, present. Use the workspace evidence to keep\nthe brief local-first, measurable, and easy to validate. Prior context: - Validation\nchecklist: List the exact smoke tests and artifact checks before declaring the work\ndone. Notes: Need a publishable recommendation, not only raw metrics. CSV adapter found\n3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First row:\nsymbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.",
+      "checklist": [
+        "Pick one to three success metrics.",
+        "Define a validation dataset or sample set.",
+        "Call out likely failure segments or edge cases."
+      ],
+      "next_handoff": "Send success criteria and risks to the coding agent."
+    },
+    {
+      "name": "Coding agent",
+      "focus": "Turn the plan into a minimal, testable implementation path.",
+      "output": "Turn the plan into a minimal, testable implementation path. for this run should center on audit, whether, forecasting, project, ready, present. Use the workspace evidence to keep the brief local-first, measurable, and easy to validate. Prior context: Clarify outcome, stakeholders, constraints, and information gaps. for this run should\ncenter on audit, whether, forecasting, project, ready, present. Use the workspace\nevidence to keep the brief local-first, measurable, and easy to validate. Prior context:\n- Validation checklist: List the exact smoke tests and artifact checks before declaring\nthe work done. Notes: Need a publishable recommendation, not only raw metrics. CSV\nadapter found 3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First\nrow: symbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.  Translate the\ntask into measurable success criteria and evaluation signals. for this run should center\non audit, whether, forecasting, project, ready, present. Use the workspace evidence to\nkeep the brief local-first, measurable, and easy to validate. Prior context: -\nValidation checklist: List the exact smoke tests and artifact checks before declaring\nthe work done. Notes: Need a publishable recommendation, not only raw metrics. CSV\nadapter found 3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First\nrow: symbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.  Clarify\noutcome, stakeholders, constraints, and information gaps. for this run should center on\naudit, whether, forecasting, project, ready, present. Use the workspace evidence to keep\nthe brief local-first, measurable, and easy to validate. Prior context: - Validation\nchecklist: List the exact smoke tests and artifact checks before declaring the work\ndone. Notes: Need a publishable recommendation, not only raw metrics. CSV adapter found\n3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First row:\nsymbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.",
+      "checklist": [
+        "Choose the smallest runnable deliverable.",
+        "Keep provider calls isolated behind helpers.",
+        "Define validation commands or smoke tests."
+      ],
+      "next_handoff": "Pass implementation shape and validation plan to the report writer."
+    },
+    {
+      "name": "Report writer",
+      "focus": "Summarize the delivery plan, decision points, and next action.",
+      "output": "Summarize the delivery plan, decision points, and next action. for this run should center on audit, whether, forecasting, project, ready, present. Use the workspace evidence to keep the brief local-first, measurable, and easy to validate. Prior context: Clarify outcome, stakeholders, constraints, and information gaps. for this run should\ncenter on audit, whether, forecasting, project, ready, present. Use the workspace\nevidence to keep the brief local-first, measurable, and easy to validate. Prior context:\n- Validation checklist: List the exact smoke tests and artifact checks before declaring\nthe work done. Notes: Need a publishable recommendation, not only raw metrics. CSV\nadapter found 3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First\nrow: symbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.  Translate the\ntask into measurable success criteria and evaluation signals. for this run should center\non audit, whether, forecasting, project, ready, present. Use the workspace evidence to\nkeep the brief local-first, measurable, and easy to validate. Prior context: -\nValidation checklist: List the exact smoke tests and artifact checks before declaring\nthe work done. Notes: Need a publishable recommendation, not only raw metrics. CSV\nadapter found 3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First\nrow: symbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.  Clarify\noutcome, stakeholders, constraints, and information gaps. for this run should center on\naudit, whether, forecasting, project, ready, present. Use the workspace evidence to keep\nthe brief local-first, measurable, and easy to validate. Prior context: - Validation\nchecklist: List the exact smoke tests and artifact checks before declaring the work\ndone. Notes: Need a publishable recommendation, not only raw metrics. CSV adapter found\n3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First row:\nsymbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.  Turn the plan into a\nminimal, testable implementation path. for this run should center on audit, whether,\nforecasting, project, ready, present. Use the workspace evidence to keep the brief\nlocal-first, measurable, and easy to validate. Prior context: Clarify outcome,\nstakeholders, constraints, and information gaps. for this run should center on audit,\nwhether, forecasting, project, ready, present. Use the workspace evidence to keep the\nbrief local-first, measurable, and easy to validate. Prior context: - Validation\nchecklist: List the exact smoke tests and artifact checks before declaring the work\ndone. Notes: Need a publishable recommendation, not only raw metrics. CSV adapter found\n3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First row:\nsymbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.  Translate the task\ninto measurable success criteria and evaluation signals. for this run should center on\naudit, whether, forecasting, project, ready, present. Use the workspace evidence to keep\nthe brief local-first, measurable, and easy to validate. Prior context: - Validation\nchecklist: List the exact smoke tests and artifact checks before declaring the work\ndone. Notes: Need a publishable recommendation, not only raw metrics. CSV adapter found\n3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First row:\nsymbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.  Clarify outcome,\nstakeholders, constraints, and information gaps. for this run should center on audit,\nwhether, forecasting, project, ready, present. Use the workspace evidence to keep the\nbrief local-first, measurable, and easy to validate. Prior context: - Validation\nchecklist: List the exact smoke tests and artifact checks before declaring the work\ndone. Notes: Need a publishable recommendation, not only raw metrics. CSV adapter found\n3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First row:\nsymbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.",
+      "checklist": [
+        "Summarize what will be built now.",
+        "List what remains optional or advanced.",
+        "End with a single next action."
+      ],
+      "next_handoff": "Package the run as a brief that can be exported or revisited."
+    }
+  ],
+  "artifacts": [
+    {
+      "title": "Execution brief",
+      "summary": "Audit data, metrics, and operational risk before promotion.",
+      "bullet_points": [
+        "Task: Audit whether the forecasting project is ready to present as a flagship portfolio piece.",
+        "Primary constraint: Honesty beats inflated claims. The baseline may remain the winning story.",
+        "Local evidence: Notes: Need a publishable recommendation, not only raw metrics.\nCSV adapter found 3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First row: symbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish."
+      ]
+    },
+    {
+      "title": "Assumptions",
+      "summary": "Make the default delivery assumptions explicit so the brief stays decision complete.",
+      "bullet_points": [
+        "The default path stays local-first and deterministic.",
+        "The primary output should be a model audit brief that is ready to export without cleanup.",
+        "The strongest next step is the smallest artifact that proves value visibly.",
+        "Persistent constraint: Honesty beats inflated claims. The baseline may remain the winning story.",
+        "Adapter evidence available: notes, csv."
+      ]
+    },
+    {
+      "title": "Dependency map",
+      "summary": "Call out what the brief depends on before implementation or promotion starts.",
+      "bullet_points": [
+        "Keep the brief export schema stable between local-first and provider-backed runs.",
+        "Tie the final recommendation to one visible artifact and one validation path.",
+        "Honor the model audit deliverables before optional upgrades expand scope.",
+        "Carry the metrics table into the final promote, hold, or reframe decision.",
+        "Mirror the enabled tool adapters inside the README and validation follow-through."
+      ]
+    },
+    {
+      "title": "Risk register",
+      "summary": "Name the delivery and story risks before implementation starts.",
+      "bullet_points": [
+        "A polished brief can still drift if validation checks are not explicit.",
+        "Optional provider paths can overshadow the local-first story if they are mixed into the default narrative."
+      ]
+    },
+    {
+      "title": "Milestone plan",
+      "summary": "Break the work into the next reviewable slices.",
+      "bullet_points": [
+        "Lock audit memo.",
+        "Lock risk register.",
+        "Lock promotion decision.",
+        "Package the final brief into a clean export pack."
+      ]
+    },
+    {
+      "title": "Open questions",
+      "summary": "Capture the questions that would most change scope or validation quality.",
+      "bullet_points": [
+        "What single artifact should a reviewer or hiring manager open first?",
+        "Which validation step must pass before the optional upgrades are even discussed?",
+        "Would a pasted diff sharpen the implementation risk readout?"
+      ]
+    },
+    {
+      "title": "Normalized input brief",
+      "summary": "Show how notes, diffs, and CSV summaries were cleaned before role routing starts.",
+      "bullet_points": [
+        "Notes adapter: 8 words of stakeholder context normalized into scope constraints and intent. | Use: Carry this into assumptions, stakeholder language, and scope guardrails.",
+        "CSV adapter: CSV adapter found 3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First row: symbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish. | Use: Use this to support success criteria, evidence quality, and promotion or hold decisions."
+      ]
+    },
+    {
+      "title": "Next-step ownership",
+      "summary": "Turn the brief into named ownership instead of a generic task list.",
+      "bullet_points": [
+        "Research lead: Lock the user story, artifact order, and scope guardrails before implementation expands. (Before the first implementation slice starts.)",
+        "Implementation owner: Ship the smallest visible artifact first and keep optional upgrades behind explicit gates. (As soon as the brief converts into code or content work.)",
+        "Reviewer: Confirm the export pack and smoke path tell the same story with README and validation follow-through. (Before promotion, release, or portfolio refresh.)",
+        "Evidence owner: Verify that the metrics summary supports the recommendation and does not overclaim. (Whenever a CSV adapter is present or a promotion decision is being made.)"
+      ]
+    },
+    {
+      "title": "Promotion decision",
+      "summary": "Treat honesty as a feature, not a fallback.",
+      "bullet_points": [
+        "State what the default runtime can really claim",
+        "Highlight where optional upgrades change the story",
+        "Choose promote, hold, or reframe with reasons"
+      ]
+    },
+    {
+      "title": "Enabled tool adapters",
+      "summary": "Reusable helpers selected for this run.",
+      "bullet_points": [
+        "Validation checklist: List the exact smoke tests and artifact checks before declaring the work done."
+      ]
+    }
+  ],
+  "critique": [
+    "Strongest default: model audit now produces a reusable decision brief instead of only role summaries.",
+    "Adapters used: notes, csv",
+    "Export readiness: 10 artifact sections can be carried into implementation or review.",
+    "If a code change is involved, add a diff adapter next so the brief can speak to exact file-level risk."
+  ],
+  "adapters_used": [
+    "notes",
+    "csv"
+  ],
+  "assumptions": [
+    "The default path stays local-first and deterministic.",
+    "The primary output should be a model audit brief that is ready to export without cleanup.",
+    "The strongest next step is the smallest artifact that proves value visibly.",
+    "Persistent constraint: Honesty beats inflated claims. The baseline may remain the winning story.",
+    "Adapter evidence available: notes, csv."
+  ],
+  "dependencies": [
+    "Keep the brief export schema stable between local-first and provider-backed runs.",
+    "Tie the final recommendation to one visible artifact and one validation path.",
+    "Honor the model audit deliverables before optional upgrades expand scope.",
+    "Carry the metrics table into the final promote, hold, or reframe decision.",
+    "Mirror the enabled tool adapters inside the README and validation follow-through."
+  ],
+  "risks": [
+    "A polished brief can still drift if validation checks are not explicit.",
+    "Optional provider paths can overshadow the local-first story if they are mixed into the default narrative."
+  ],
+  "milestones": [
+    "Lock audit memo.",
+    "Lock risk register.",
+    "Lock promotion decision.",
+    "Package the final brief into a clean export pack."
+  ],
+  "open_questions": [
+    "What single artifact should a reviewer or hiring manager open first?",
+    "Which validation step must pass before the optional upgrades are even discussed?",
+    "Would a pasted diff sharpen the implementation risk readout?"
+  ],
+  "adapter_digest": [
+    "Notes adapter normalized 8 words of stakeholder context.",
+    "CSV adapter found 3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First row: symbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish."
+  ],
+  "critique_rounds": [
+    {
+      "reviewer": "Data analyst",
+      "target": "Research agent",
+      "concern": "Scope is useful, but success criteria need one measurable proof path.",
+      "resolution": "Tie the brief to one visible artifact, one smoke test, and one acceptance claim."
+    },
+    {
+      "reviewer": "Coding agent",
+      "target": "Data analyst",
+      "concern": "The evidence readout is credible, but it still needs a smallest runnable slice.",
+      "resolution": "Sequence the work so the exported brief and validation path land before optional upgrades."
+    },
+    {
+      "reviewer": "Report writer",
+      "target": "Coding agent",
+      "concern": "Implementation notes alone do not help a teammate act immediately.",
+      "resolution": "End the model audit with milestones, risks, and a single explicit next action."
+    }
+  ],
+  "normalized_inputs": [
+    {
+      "source": "Notes adapter",
+      "summary": "8 words of stakeholder context normalized into scope constraints and intent.",
+      "evidence": "Need a publishable recommendation, not only raw metrics.",
+      "recommended_use": "Carry this into assumptions, stakeholder language, and scope guardrails.",
+      "signals": [
+        "Contains explicit constraint language."
+      ],
+      "metrics": [
+        "8 words",
+        "1 sentence blocks"
+      ],
+      "highlights": [
+        "Need a publishable recommendation, not only raw metrics"
+      ]
+    },
+    {
+      "source": "CSV adapter",
+      "summary": "CSV adapter found 3 rows with columns [symbol, skill_vs_naive, risk_score, regime]. First row: symbol=AAPL, skill_vs_naive=0.00, risk_score=0.80, regime=bearish.",
+      "evidence": "symbol,skill_vs_naive,risk_score,regime\nAAPL,0.00,0.80,bearish\nAMZN,0.01,0.79,bullish\nMSFT,0.01,0.57,range-bound",
+      "recommended_use": "Use this to support success criteria, evidence quality, and promotion or hold decisions.",
+      "signals": [
+        "Contains metrics that can support a promote/hold decision.",
+        "Contains grouping fields that can shape comparisons or rollout slices."
+      ],
+      "metrics": [
+        "3 rows",
+        "4 columns",
+        "Numeric columns: skill_vs_naive, risk_score"
+      ],
+      "highlights": [
+        "AAPL,0.00,0.80,bearish",
+        "AMZN,0.01,0.79,bullish",
+        "MSFT,0.01,0.57,range-bound"
+      ]
+    }
+  ],
+  "ownership_plan": [
+    {
+      "owner": "Research lead",
+      "responsibility": "Lock the user story, artifact order, and scope guardrails before implementation expands.",
+      "trigger": "Before the first implementation slice starts."
+    },
+    {
+      "owner": "Implementation owner",
+      "responsibility": "Ship the smallest visible artifact first and keep optional upgrades behind explicit gates.",
+      "trigger": "As soon as the brief converts into code or content work."
+    },
+    {
+      "owner": "Reviewer",
+      "responsibility": "Confirm the export pack and smoke path tell the same story with README and validation follow-through.",
+      "trigger": "Before promotion, release, or portfolio refresh."
+    },
+    {
+      "owner": "Evidence owner",
+      "responsibility": "Verify that the metrics summary supports the recommendation and does not overclaim.",
+      "trigger": "Whenever a CSV adapter is present or a promotion decision is being made."
+    }
+  ],
+  "export_manifest": [
+    {
+      "asset": "Brief pack",
+      "purpose": "Polished execution brief for human review and handoff.",
+      "filename": "brief-pack.md",
+      "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\10eb3d9d3507\\brief-pack.md"
+    },
+    {
+      "asset": "Structured bundle",
+      "purpose": "Schema-stable JSON bundle for downstream reuse.",
+      "filename": "brief-pack.json",
+      "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\10eb3d9d3507\\brief-pack.json"
+    },
+    {
+      "asset": "Adapter evidence",
+      "purpose": "Show normalized notes, diff, and CSV evidence before routing.",
+      "filename": "adapter-evidence.md",
+      "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\10eb3d9d3507\\adapter-evidence.md"
+    },
+    {
+      "asset": "Ownership plan",
+      "purpose": "Turn the brief into named owners and triggers.",
+      "filename": "ownership-plan.md",
+      "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\10eb3d9d3507\\ownership-plan.md"
+    },
+    {
+      "asset": "Next actions",
+      "purpose": "Capture milestones, questions, and the immediate next move.",
+      "filename": "next-actions.md",
+      "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\10eb3d9d3507\\next-actions.md"
+    },
+    {
+      "asset": "Run summary",
+      "purpose": "Quick skim version of the current run.",
+      "filename": "summary.txt",
+      "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\10eb3d9d3507\\summary.txt"
+    }
+  ]
+}

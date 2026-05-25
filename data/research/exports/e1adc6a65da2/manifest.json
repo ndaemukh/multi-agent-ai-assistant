@@ -1,0 +1,44 @@
+[
+  {
+    "asset": "Brief pack",
+    "purpose": "Polished execution brief for human review and handoff.",
+    "filename": "brief-pack.md",
+    "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\e1adc6a65da2\\brief-pack.md"
+  },
+  {
+    "asset": "Structured bundle",
+    "purpose": "Schema-stable JSON bundle for downstream reuse.",
+    "filename": "brief-pack.json",
+    "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\e1adc6a65da2\\brief-pack.json"
+  },
+  {
+    "asset": "Adapter evidence",
+    "purpose": "Show normalized notes, diff, and CSV evidence before routing.",
+    "filename": "adapter-evidence.md",
+    "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\e1adc6a65da2\\adapter-evidence.md"
+  },
+  {
+    "asset": "Ownership plan",
+    "purpose": "Turn the brief into named owners and triggers.",
+    "filename": "ownership-plan.md",
+    "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\e1adc6a65da2\\ownership-plan.md"
+  },
+  {
+    "asset": "Next actions",
+    "purpose": "Capture milestones, questions, and the immediate next move.",
+    "filename": "next-actions.md",
+    "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\e1adc6a65da2\\next-actions.md"
+  },
+  {
+    "asset": "Run summary",
+    "purpose": "Quick skim version of the current run.",
+    "filename": "summary.txt",
+    "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\e1adc6a65da2\\summary.txt"
+  },
+  {
+    "asset": "Packaged archive",
+    "purpose": "Single-file handoff bundle for sharing the full run pack.",
+    "filename": "brief-pack.zip",
+    "path": "C:\\Users\\NMukhuba\\Downloads\\ML & AI portfolio\\projects\\multi-agent-ai-assistant\\data\\research\\exports\\e1adc6a65da2\\brief-pack.zip"
+  }
+]
